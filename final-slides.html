@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Interactive 15-slide ECE 321 Final Exam Review with animated circuit diagrams, live sliders, and concise plain-English takeaways across all 7 topics.">
+<title>Interactive Final Review Slides · ECE 321</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/guide-fonts.css">
+<link rel="stylesheet" href="assets/navbar.css">
+<link rel="stylesheet" href="assets/final-slides.css">
+<script src="assets/search-index.js" defer></script>
+<script src="assets/nav.js" defer></script>
+<script src="assets/final-slides.js" defer></script>
+</head>
+<body class="deck-body">
+<header class="sn" data-prefix=""><a class="sn-brand" href="index.html#home"><span class="sn-logo"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 16C8 5 12 5 16 16S24 27 28 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></span><span>ECE <strong>321</strong></span></a><button class="sn-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sn-collapse"><span></span><span></span><span></span></button><div class="sn-collapse" id="sn-collapse"><div class="sn-menu" role="navigation" aria-label="Course navigation"><a class="sn-link" href="index.html#syllabus">Syllabus</a><div class="sn-dd"><button class="sn-btn" type="button" aria-haspopup="true" aria-expanded="false">Guides<svg class="sn-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="sn-panel"><a class="sn-item" href="index.html#lessons"><span class="sn-label">Lesson guides</span><span class="sn-desc">Filled notetakers, one per lesson</span></a><a class="sn-item" href="index.html#homework"><span class="sn-label">Reading guides</span><span class="sn-desc">Homework readings and worked problems</span></a></div></div><a class="sn-link" href="index.html#study">Study sessions</a><div class="sn-dd"><button class="sn-btn" type="button" aria-haspopup="true" aria-expanded="false">Reference<svg class="sn-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="sn-panel sn-wide"><a class="sn-item" href="course-docs/index.html"><span class="sn-label">All course documents</span></a><div class="sn-sub">Documents</div><a class="sn-item" href="course-docs/ai-setup.html"><span class="sn-label">AI Setup (Optional) · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/ethics-1.html"><span class="sn-label">Ethics Case Study #1: &quot;To Ship or Not to Ship&quot; · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/hints.html"><span class="sn-label">Homework Hint Guide (H1–H13) · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/labs.html"><span class="sn-label">Laboratory Handouts &amp; Guides · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/multisim.html"><span class="sn-label">Multisim Installation &amp; Setup Guide · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/objectives.html"><span class="sn-label">Lesson Objectives · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/policy.html"><span class="sn-label">Course Policy · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/practical-exercises.html"><span class="sn-label">Practical Exercises (PE1–PE8) · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/presentations.html"><span class="sn-label">5-Minute Special Topic Presentations · ECE 321 Electronics I</span></a><a class="sn-item" href="course-docs/syllabus.html"><span class="sn-label">Course Syllabus (Version 6) · ECE 321 Electronics I</span></a><a class="sn-item" href="equation-sheets/index.html"><span class="sn-label">All equation sheets</span></a><div class="sn-sub">Equation sheets</div><a class="sn-item" href="equation-sheets/ece245.html"><span class="sn-label">ECE 245 Helpful Equations Sheet 1</span></a><a class="sn-item" href="equation-sheets/sheet-1.html"><span class="sn-label">ECE 321 Equation Sheet 1: Semiconductor Physics &amp; Diodes</span></a><a class="sn-item" href="equation-sheets/sheet-2.html"><span class="sn-label">ECE 321 Equation Sheet 2: MOSFET Fundamentals &amp; DC Analysis</span></a><a class="sn-item" href="equation-sheets/sheet-3.html"><span class="sn-label">ECE 321 Equation Sheet 3: Transistor Amplifiers &amp; BJTs</span></a><a class="sn-item" href="equation-sheets/sheet-4.html"><span class="sn-label">ECE 321 Equation Sheet 4: Digital Logic</span></a></div></div></div><form class="sn-search" role="search" onsubmit="return false"><span class="sn-sicon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2" stroke="currentColor" stroke-width="2"/><path d="m15.2 15.2 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><input class="sn-input" type="search" placeholder="Search pages" aria-label="Search pages" autocomplete="off" spellcheck="false"><kbd class="sn-kbd" aria-hidden="true">/</kbd><div class="sn-results" role="listbox" hidden></div></form></div></header>
+
+<div class="deck-progress" aria-hidden="true"><div class="deck-progress-bar" id="progress-bar"></div></div>
+
+<nav class="deck-rail" aria-label="Jump to topic">
+  <button class="rail-pill is-active" data-goto="0">Start</button>
+  <button class="rail-pill" data-goto="1">1. Physics</button>
+  <button class="rail-pill" data-goto="3">2. Diodes</button>
+  <button class="rail-pill" data-goto="4">3. Diode Ckts</button>
+  <button class="rail-pill" data-goto="6">4. Transistors</button>
+  <button class="rail-pill" data-goto="8">5. Amplifiers</button>
+  <button class="rail-pill" data-goto="10">6. CMOS Logic</button>
+  <button class="rail-pill" data-goto="13">7. Memory</button>
+  <button class="rail-pill" data-goto="14">Checklist</button>
+  <span class="rail-spacer"></span>
+  <span class="rail-meta" id="rail-meta">Slide 1 of 15</span>
+</nav>
+
+<main class="deck-stage" id="deck-stage">
+
+<!-- ==================== SLIDE 1: COURSE MAP ==================== -->
+<section class="slide is-active" data-topic="Start" data-title="Final Exam Map &amp; Game Plan">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">ECE 321 · INTERACTIVE FINAL REVIEW · 15 SLIDES</p>
+      <h1 class="s-title">Everything You Need for the Final, Visually</h1>
+      <p class="s-sub">From silicon atoms to 6-transistor memory — click any card below to jump straight there, or press <b>→</b> / <b>Space</b> to step through.</p>
+    </div>
+    <span class="s-badge">Lessons 01–36 · Syllabus v6</span>
+  </div>
+
+  <!-- Animated signal chain -->
+  <div class="viz-card" style="padding:10px 14px; margin-bottom:14px;">
+    <svg viewBox="0 0 840 62" aria-label="Course progression from silicon to memory">
+      <line x1="55" y1="31" x2="785" y2="31" stroke="#232c3a" stroke-width="3"/>
+      <line x1="55" y1="31" x2="785" y2="31" stroke="#ff8f5a" stroke-width="3" class="anim-flow"/>
+      <g font-family="Inter,sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+        <circle cx="55" cy="31" r="16" fill="#0d1118" stroke="#5cb8ff" stroke-width="2"/><text x="55" y="35" fill="#5cb8ff">Si</text>
+        <circle cx="177" cy="31" r="16" fill="#0d1118" stroke="#ff8f5a" stroke-width="2"/><text x="177" y="35" fill="#ff8f5a">PN</text>
+        <circle cx="299" cy="31" r="16" fill="#0d1118" stroke="#ffd166" stroke-width="2"/><text x="299" y="35" fill="#ffd166">D</text>
+        <circle cx="421" cy="31" r="16" fill="#0d1118" stroke="#4ce0b3" stroke-width="2"/><text x="421" y="35" fill="#4ce0b3">FET</text>
+        <circle cx="543" cy="31" r="16" fill="#0d1118" stroke="#ff8f5a" stroke-width="2"/><text x="543" y="35" fill="#ff8f5a">Amp</text>
+        <circle cx="665" cy="31" r="16" fill="#0d1118" stroke="#5cb8ff" stroke-width="2"/><text x="665" y="35" fill="#5cb8ff">Gate</text>
+        <circle cx="785" cy="31" r="16" fill="#0d1118" stroke="#b794f4" stroke-width="2"/><text x="785" y="35" fill="#b794f4">RAM</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="chain-grid">
+    <button class="chain-card" data-goto="1"><span class="chain-num">01 · Slides 2–3</span><span class="chain-name">Semiconductor Physics</span><span class="chain-sub">Doping, carriers, drift &amp; diffusion</span></button>
+    <button class="chain-card" data-goto="3"><span class="chain-num">02 · Slide 4</span><span class="chain-name">Diode Fundamentals</span><span class="chain-sub">PN-junction, barrier &amp; biasing</span></button>
+    <button class="chain-card" data-goto="4"><span class="chain-num">03 · Slides 5–6</span><span class="chain-name">Diode Circuits</span><span class="chain-sub">CVD, Gauss-Seidel, Zener &amp; ripple</span></button>
+    <button class="chain-card" data-goto="6"><span class="chain-num">04 · Slides 7–8</span><span class="chain-name">Transistors</span><span class="chain-sub">MOSFET modes, bias &amp; BJT basics</span></button>
+    <button class="chain-card" data-goto="8"><span class="chain-num">05 · Slides 9–10</span><span class="chain-name">Amplifiers</span><span class="chain-sub">CS/CD/CG, T-model, swing &amp; design</span></button>
+    <button class="chain-card" data-goto="10"><span class="chain-num">06 · Slides 11–13</span><span class="chain-name">CMOS Logic</span><span class="chain-sub">PUN/PDN, VTC, sizing, delay &amp; power</span></button>
+    <button class="chain-card" data-goto="13"><span class="chain-num">07 · Slide 14</span><span class="chain-name">Memory</span><span class="chain-sub">SR latches &amp; 6T SRAM read/write</span></button>
+  </div>
+
+  <div class="golden-strip">
+    <div class="golden-item"><b>The ‡ Badge</b><span>Any formula marked <span class="nos">‡</span> is <b>not</b> on the official equation sheets — know how to derive or recall it.</span></div>
+    <div class="golden-item"><b>Match Your Units</b><span>Use <b>cm</b> for silicon, <b>Kelvin</b> for temp, <b>mA &amp; kΩ</b> together, and remember <b>kΩ × fF = ps</b>.</span></div>
+    <div class="golden-item"><b>Play With Diagrams</b><span>Every slide has live sliders, toggles, or step buttons — move them to build intuition fast.</span></div>
+    <div class="golden-item"><b>Shortcuts</b><span><b>← / →</b> or <b>Space</b> to move · <b>O</b> for slide grid · <b>F</b> for fullscreen · <a href="final-review.html" style="color:var(--accent)">Full text guide ↗</a></span></div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 2: SEMICONDUCTOR PHYSICS - DOPING ==================== -->
+<section class="slide" data-topic="1. Physics" data-title="Carriers, Doping &amp; Mass-Action">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 1 · SEMICONDUCTOR PHYSICS (LESSONS 01–02)</p>
+      <h2 class="s-title">Carriers, Doping &amp; Temperature</h2>
+      <p class="s-sub">Pure silicon barely conducts. Adding tiny amounts of impurities lets us choose whether electrons or holes dominate.</p>
+    </div>
+    <span class="s-badge">Slide 2 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s2-mode">
+          <button class="is-on" data-val="intrinsic">Intrinsic (Pure Si)</button>
+          <button data-val="ntype">n-type (+Donors)</button>
+          <button data-val="ptype">p-type (+Acceptors)</button>
+          <button data-val="comp">Compensated</button>
+        </div>
+      </div>
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s2-temp">Temp (T)</label>
+          <input id="s2-temp" type="range" min="250" max="400" step="5" value="300">
+          <span class="val" id="s2-temp-val">300 K</span>
+        </div>
+      </div>
+      <svg id="s2-svg" viewBox="0 0 480 230" aria-label="Silicon crystal doping visualizer">
+        <!-- Crystal background -->
+        <rect x="8" y="8" width="280" height="214" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="148" y="26" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle" id="s2-lattice-lbl">PURE SILICON LATTICE</text>
+        <!-- Lattice bonds -->
+        <g stroke="#232c3a" stroke-width="1.5">
+          <line x1="60" y1="68" x2="236" y2="68"/><line x1="60" y1="125" x2="236" y2="125"/><line x1="60" y1="182" x2="236" y2="182"/>
+          <line x1="60" y1="68" x2="60" y2="182"/><line x1="148" y1="68" x2="148" y2="182"/><line x1="236" y1="68" x2="236" y2="182"/>
+        </g>
+        <!-- Silicon atoms -->
+        <g fill="#141a24" stroke="#3a475c" stroke-width="1.5" font-family="monospace" font-size="11" text-anchor="middle">
+          <circle cx="60" cy="68" r="15"/><text x="60" y="72" fill="#a9b4c4" stroke="none">Si</text>
+          <circle cx="148" cy="68" r="15"/><text x="148" y="72" fill="#a9b4c4" stroke="none">Si</text>
+          <circle cx="236" cy="68" r="15"/><text x="236" y="72" fill="#a9b4c4" stroke="none">Si</text>
+          <circle cx="60" cy="125" r="15"/><text x="60" y="129" fill="#a9b4c4" stroke="none">Si</text>
+          <circle id="s2-center-atom" cx="148" cy="125" r="17" fill="#141a24" stroke="#3a475c" stroke-width="2"/><text id="s2-center-txt" x="148" y="129" fill="#a9b4c4" stroke="none" font-weight="700">Si</text>
+          <circle cx="236" cy="125" r="15"/><text x="236" y="129" fill="#a9b4c4" stroke="none">Si</text>
+          <circle cx="60" cy="182" r="15"/><text x="60" y="186" fill="#a9b4c4" stroke="none">Si</text>
+          <circle cx="148" cy="182" r="15"/><text x="148" y="186" fill="#a9b4c4" stroke="none">Si</text>
+          <circle cx="236" cy="182" r="15"/><text x="236" y="186" fill="#a9b4c4" stroke="none">Si</text>
+        </g>
+        <!-- Animated mobile carriers container -->
+        <g id="s2-carriers"></g>
+
+        <!-- Right: Log-scale carrier balance bar -->
+        <rect x="302" y="8" width="170" height="214" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="387" y="26" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle">CARRIER BALANCE (LOG)</text>
+        <line x1="316" y1="186" x2="458" y2="186" stroke="#34425a" stroke-width="1.5"/>
+        <!-- n bar -->
+        <rect id="s2-bar-n" x="332" y="110" width="40" height="76" rx="4" fill="#5cb8ff"/>
+        <text x="352" y="202" fill="#5cb8ff" font-size="11" font-family="monospace" text-anchor="middle" font-weight="700">e⁻ (n)</text>
+        <text id="s2-val-n" x="352" y="102" fill="#f4f6fa" font-size="10.5" font-family="monospace" text-anchor="middle">1.5e10</text>
+        <!-- p bar -->
+        <rect id="s2-bar-p" x="402" y="110" width="40" height="76" rx="4" fill="#ff8f5a"/>
+        <text x="422" y="202" fill="#ff8f5a" font-size="11" font-family="monospace" text-anchor="middle" font-weight="700">h⁺ (p)</text>
+        <text id="s2-val-p" x="422" y="102" fill="#f4f6fa" font-size="10.5" font-family="monospace" text-anchor="middle">1.5e10</text>
+      </svg>
+      <div class="viz-readout" id="s2-readout">
+        <span class="ro-chip blue">Intrinsic nᵢ: <b id="s2-ni">1.50×10¹⁰ cm⁻³</b></span>
+        <span class="ro-chip">Thermal V_T: <b id="s2-vt">25.9 mV</b></span>
+        <span class="ro-chip mint" id="s2-note">Equal electrons &amp; holes</span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Big Idea</h3>
+        <ul class="pt-list">
+          <li><b>Heat breaks bonds</b>, creating equal electron–hole pairs. Raising temperature makes intrinsic carriers shoot up exponentially.</li>
+          <li><b>n-type (Group V, like Phosphorus):</b> donates free electrons. Electrons are the <b>majority</b>; holes get suppressed.</li>
+          <li><b>p-type (Group III, like Boron):</b> accepts electrons, leaving free holes. Holes are the <b>majority</b>.</li>
+          <li><b>Compensated doping:</b> when both dopants are present, they cancel — whichever side has more wins!</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Must-Know Formulas (With Names)</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">n · p = nᵢ²</span><span class="eq-lbl">Mass-action law (always holds at equilibrium)</span></div>
+          <div class="eq-item"><span class="eq-m">nᵢ = B T³⁄² e<sup>−E<sub>g</sub>/2kT</sup></span><span class="eq-lbl">Intrinsic carriers (Si @ 300 K: 1.5×10¹⁰ cm⁻³)</span></div>
+          <div class="eq-item"><span class="eq-m">V<sub>T</sub> = kT / q</span><span class="eq-lbl">Thermal voltage (25.9 mV @ 300 K; 25 mV @ 290 K)</span></div>
+          <div class="eq-item"><span class="eq-m">Majority ≈ |N<sub>D</sub> − N<sub>A</sub>| <span class="nos">‡</span></span><span class="eq-lbl">Net doping when both donors &amp; acceptors exist</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 3: DRIFT VS DIFFUSION ==================== -->
+<section class="slide" data-topic="1. Physics" data-title="Drift vs. Diffusion Current">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 1 · SEMICONDUCTOR PHYSICS (LESSON 02)</p>
+      <h2 class="s-title">Two Ways Current Flows: Drift vs. Diffusion</h2>
+      <p class="s-sub">Electric fields <b>push</b> charges (drift). Crowded charges <b>spread out</b> on their own (diffusion).</p>
+    </div>
+    <span class="s-badge">Slide 3 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s3-efield">E-Field</label>
+          <input id="s3-efield" type="range" min="-2" max="2" step="1" value="1">
+          <span class="val" id="s3-efield-val">+Right</span>
+        </div>
+        <button class="act-btn ghost" id="s3-flip">Flip Field</button>
+      </div>
+
+      <svg id="s3-svg" viewBox="0 0 480 235" aria-label="Drift and diffusion current animation">
+        <!-- Left chamber: DRIFT -->
+        <rect x="6" y="8" width="228" height="218" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="120" y="27" fill="#ff8f5a" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle">DRIFT (E-FIELD PUSH)</text>
+        <!-- E-field arrow -->
+        <g id="s3-earrow">
+          <line x1="44" y1="50" x2="196" y2="50" stroke="#ffd166" stroke-width="2.5"/>
+          <polygon id="s3-ehead" points="196,44 208,50 196,56" fill="#ffd166"/>
+          <text x="120" y="44" fill="#ffd166" font-size="10.5" font-family="monospace" text-anchor="middle">Electric Field E</text>
+        </g>
+        <!-- Drift lanes -->
+        <line x1="24" y1="102" x2="216" y2="102" stroke="#ff8f5a" stroke-width="2" class="anim-flow" id="s3-h-lane"/>
+        <circle cx="70" cy="102" r="9" fill="#ff8f5a"/><text x="70" y="106" fill="#06080c" font-size="11" font-weight="800" text-anchor="middle">+</text>
+        <circle cx="150" cy="102" r="9" fill="#ff8f5a"/><text x="150" y="106" fill="#06080c" font-size="11" font-weight="800" text-anchor="middle">+</text>
+        <text x="120" y="86" fill="#ff8f5a" font-size="10.5" font-family="Inter,sans-serif" text-anchor="middle" id="s3-h-lbl">Holes move WITH E</text>
+
+        <line x1="24" y1="158" x2="216" y2="158" stroke="#5cb8ff" stroke-width="2" class="anim-flow-rev" id="s3-e-lane"/>
+        <circle cx="90" cy="158" r="9" fill="#5cb8ff"/><text x="90" y="162" fill="#06080c" font-size="12" font-weight="800" text-anchor="middle">−</text>
+        <circle cx="170" cy="158" r="9" fill="#5cb8ff"/><text x="170" y="162" fill="#06080c" font-size="12" font-weight="800" text-anchor="middle">−</text>
+        <text x="120" y="142" fill="#5cb8ff" font-size="10.5" font-family="Inter,sans-serif" text-anchor="middle" id="s3-e-lbl">Electrons move OPPOSITE E</text>
+
+        <rect x="22" y="186" width="196" height="28" rx="6" fill="#141a24" stroke="#232c3a"/>
+        <text x="120" y="204" fill="#4ce0b3" font-size="11" font-family="monospace" text-anchor="middle" id="s3-j-lbl">Both ADD → Net J_drift →</text>
+
+        <!-- Right chamber: DIFFUSION -->
+        <rect x="246" y="8" width="228" height="218" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="360" y="27" fill="#4ce0b3" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle">DIFFUSION (CROWD SPREAD)</text>
+        <!-- Gradient wedge -->
+        <polygon points="264,95 264,52 456,95" fill="rgba(76,224,179,0.16)" stroke="#4ce0b3" stroke-width="1.5"/>
+        <text x="292" y="68" fill="#4ce0b3" font-size="10" font-family="monospace">HIGH</text>
+        <text x="424" y="88" fill="#a9b4c4" font-size="10" font-family="monospace">LOW</text>
+        <!-- Diffusion flow arrows -->
+        <line x1="274" y1="126" x2="446" y2="126" stroke="#ff8f5a" stroke-width="2" class="anim-flow"/>
+        <circle cx="290" cy="126" r="7" fill="#ff8f5a"/><circle cx="312" cy="126" r="7" fill="#ff8f5a"/><circle cx="348" cy="126" r="7" fill="#ff8f5a"/><circle cx="406" cy="126" r="7" fill="#ff8f5a"/>
+        <text x="360" y="114" fill="#ff8f5a" font-size="10.5" font-family="Inter,sans-serif" text-anchor="middle">Holes spread → (Current →)</text>
+
+        <line x1="274" y1="164" x2="446" y2="164" stroke="#5cb8ff" stroke-width="2" class="anim-flow"/>
+        <circle cx="290" cy="164" r="7" fill="#5cb8ff"/><circle cx="312" cy="164" r="7" fill="#5cb8ff"/><circle cx="348" cy="164" r="7" fill="#5cb8ff"/><circle cx="406" cy="164" r="7" fill="#5cb8ff"/>
+        <text x="360" y="152" fill="#5cb8ff" font-size="10.5" font-family="Inter,sans-serif" text-anchor="middle">Electrons spread → (Current ←)</text>
+
+        <rect x="262" y="186" width="196" height="28" rx="6" fill="#141a24" stroke="#232c3a"/>
+        <text x="360" y="204" fill="#ffd166" font-size="11" font-family="monospace" text-anchor="middle">No E-field needed! Needs slope</text>
+      </svg>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Key Intuition</h3>
+        <ul class="pt-list">
+          <li><b>Drift = Ohm's Law inside silicon.</b> Even though electrons move opposite to holes, negative charge moving left equals positive current moving right — so both <b>add together</b>.</li>
+          <li><b>Electrons are ~2.8× faster than holes</b> in silicon (higher mobility), which is why NMOS beats PMOS later in the course!</li>
+          <li><b>Diffusion needs no electric field</b> — just a concentration slope (like perfume spreading across a room).</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Must-Know Formulas</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">J<sub>drift</sub> = q(pμ<sub>p</sub> + nμ<sub>n</sub>)E = σE</span><span class="eq-lbl">Drift current density (σ = conductivity)</span></div>
+          <div class="eq-item"><span class="eq-m">ρ = 1/σ ,  R = ρL / A <span class="nos">‡</span></span><span class="eq-lbl">Resistivity &amp; bar resistance (keep cm!)</span></div>
+          <div class="eq-item"><span class="eq-m">J<sub>diff</sub> = q D<sub>n</sub>(dn/dx) − q D<sub>p</sub>(dp/dx)</span><span class="eq-lbl">Diffusion current from density slope</span></div>
+          <div class="eq-item"><span class="eq-m">D<sub>n</sub>/μ<sub>n</sub> = D<sub>p</sub>/μ<sub>p</sub> = V<sub>T</sub></span><span class="eq-lbl">Einstein relation (links diffusion &amp; drift)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 4: PN JUNCTION ==================== -->
+<section class="slide" data-topic="2. Diodes" data-title="PN-Junction &amp; Biasing">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 2 · DIODE FUNDAMENTALS (LESSONS 02–04)</p>
+      <h2 class="s-title">Inside the PN-Junction: The Depletion Barrier</h2>
+      <p class="s-sub">Slide the applied voltage to see how forward bias shrinks the barrier and reverse bias widens it.</p>
+    </div>
+    <span class="s-badge">Slide 4 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s4-vd">Bias V_D</label>
+          <input id="s4-vd" type="range" min="-5" max="0.7" step="0.1" value="0">
+          <span class="val" id="s4-vd-val">0.0 V</span>
+        </div>
+        <div class="seg" id="s4-presets">
+          <button data-v="-4">Reverse</button>
+          <button class="is-on" data-v="0">Equilibrium</button>
+          <button data-v="0.7">Forward</button>
+        </div>
+      </div>
+
+      <svg id="s4-svg" viewBox="0 0 480 225" aria-label="PN junction depletion region animation">
+        <!-- P-side and N-side regions -->
+        <rect x="18" y="34" width="222" height="122" fill="rgba(255,143,90,0.12)" stroke="#ff8f5a" stroke-width="1.5"/>
+        <rect x="240" y="34" width="222" height="122" fill="rgba(92,184,255,0.12)" stroke="#5cb8ff" stroke-width="1.5"/>
+        <text x="48" y="56" fill="#ff8f5a" font-size="13" font-weight="700">P-type</text>
+        <text x="48" y="72" fill="#a9b4c4" font-size="10.5">(holes +)</text>
+        <text x="405" y="56" fill="#5cb8ff" font-size="13" font-weight="700">N-type</text>
+        <text x="392" y="72" fill="#a9b4c4" font-size="10.5">(electrons −)</text>
+
+        <!-- Dynamic depletion zone -->
+        <rect id="s4-dep-p" x="188" y="34" width="52" height="122" fill="rgba(255,209,102,0.16)" stroke="#ffd166" stroke-dasharray="4 3"/>
+        <rect id="s4-dep-n" x="240" y="34" width="52" height="122" fill="rgba(255,209,102,0.16)" stroke="#ffd166" stroke-dasharray="4 3"/>
+        <line x1="240" y1="24" x2="240" y2="164" stroke="#f4f6fa" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+        <!-- Fixed bound ions -->
+        <g id="s4-ions-p" fill="#ff8f5a" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">
+          <text x="214" y="68">⊖</text><text x="214" y="102">⊖</text><text x="214" y="136">⊖</text>
+        </g>
+        <g id="s4-ions-n" fill="#5cb8ff" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">
+          <text x="266" y="68">⊕</text><text x="266" y="102">⊕</text><text x="266" y="136">⊕</text>
+        </g>
+
+        <!-- Current flow indicator -->
+        <line id="s4-flow" x1="65" y1="100" x2="415" y2="100" stroke="#4ce0b3" stroke-width="3" opacity="0"/>
+
+        <!-- Width bracket -->
+        <line id="s4-wline" x1="188" y1="176" x2="292" y2="176" stroke="#ffd166" stroke-width="2"/>
+        <text x="240" y="196" fill="#ffd166" font-size="11.5" font-family="monospace" text-anchor="middle" id="s4-wlbl">Depletion Width W</text>
+
+        <!-- Barrier height bar at bottom -->
+        <text x="240" y="216" fill="#e4eaf3" font-size="11.5" font-family="Inter,sans-serif" text-anchor="middle" id="s4-status">Equilibrium: Drift = Diffusion → Net Current = 0</text>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip">Barrier Height: <b id="s4-barrier">0.72 V</b></span>
+        <span class="ro-chip blue">Width W: <b id="s4-wmult">1.00×</b></span>
+        <span class="ro-chip mint">Current: <b id="s4-curr">0 mA</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>What Physically Happens</h3>
+        <ul class="pt-list">
+          <li><b>At equilibrium:</b> holes diffuse right and electrons diffuse left, leaving behind locked-in charged atoms (the <b>depletion zone</b>). That creates a built-in wall <b>V₀</b> (~0.7 V) that stops further net flow.</li>
+          <li><b>Forward bias (+ on P):</b> lowers the wall and narrows the dead zone → diffusion wins and current explodes exponentially.</li>
+          <li><b>Reverse bias (+ on N):</b> raises the wall and widens the dead zone → acts like a voltage-controlled capacitor (only tiny leakage current flows).</li>
+          <li><b>Lighter-doped side widens more!</b> Total locked charge on both sides must balance.</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Must-Know Formulas</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">V₀ = V<sub>T</sub> ln(N<sub>A</sub> N<sub>D</sub> / nᵢ²)</span><span class="eq-lbl">Built-in barrier voltage</span></div>
+          <div class="eq-item"><span class="eq-m">W ∝ √(V₀ − V<sub>D</sub>)</span><span class="eq-lbl">Depletion width (grows in reverse bias)</span></div>
+          <div class="eq-item"><span class="eq-m">N<sub>A</sub> x<sub>p</sub> = N<sub>D</sub> x<sub>n</sub></span><span class="eq-lbl">Charge balance (lighter side is wider)</span></div>
+          <div class="eq-item"><span class="eq-m">i<sub>D</sub> = I<sub>S</sub>(e<sup>v<sub>D</sub>/nV<sub>T</sub></sup> − 1)</span><span class="eq-lbl">Shockley diode equation (n = 1 to 2)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 5: DIODE MODELS & GAUSS-SEIDEL ==================== -->
+<section class="slide" data-topic="3. Diode Ckts" data-title="Diode Models, Breakdown &amp; Gauss-Seidel">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 2 &amp; 3 · DIODE CIRCUIT ANALYSIS (LESSONS 04–05)</p>
+      <h2 class="s-title">Diode Models &amp; Solving Diode Circuits</h2>
+      <p class="s-sub">Switch between the 4 diode models, or click <b>Step Gauss-Seidel</b> to watch the exact solver converge on the Q-point.</p>
+    </div>
+    <span class="s-badge">Slide 5 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s5-model">
+          <button class="is-on" data-m="shockley">Shockley (Exact)</button>
+          <button data-m="ideal">Ideal</button>
+          <button data-m="cvd">CVD (0.7 V)</button>
+          <button data-m="zener">Zener</button>
+        </div>
+        <button class="act-btn" id="s5-gs-step">Step Gauss-Seidel</button>
+        <button class="act-btn ghost" id="s5-gs-reset">Reset</button>
+      </div>
+
+      <svg id="s5-svg" viewBox="0 0 480 230" aria-label="Diode I-V curve and Gauss-Seidel convergence">
+        <!-- Axes -->
+        <line x1="220" y1="18" x2="220" y2="212" stroke="#3a475c" stroke-width="1.5"/>
+        <line x1="24" y1="150" x2="462" y2="150" stroke="#3a475c" stroke-width="1.5"/>
+        <text x="454" y="142" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="end">v_D</text>
+        <text x="228" y="28" fill="#a9b4c4" font-size="11" font-family="monospace">i_D</text>
+
+        <!-- Shockley curve (always faint reference) -->
+        <path d="M 80 151 L 220 150 Q 320 150 342 135 T 370 28" fill="none" stroke="#34425a" stroke-width="2" stroke-dasharray="4 3"/>
+
+        <!-- Active model highlight -->
+        <path id="s5-curve" d="M 80 151 L 220 150 Q 320 150 342 135 T 370 28" fill="none" stroke="#ff8f5a" stroke-width="3"/>
+
+        <!-- Load line (shown during Gauss-Seidel) -->
+        <line id="s5-loadline" x1="220" y1="50" x2="430" y2="150" stroke="#5cb8ff" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+        <text x="422" y="138" fill="#5cb8ff" font-size="10.5" font-family="monospace" text-anchor="end">Load Line</text>
+
+        <!-- Gauss-Seidel bounce path -->
+        <polyline id="s5-gs-path" points="" fill="none" stroke="#ffd166" stroke-width="2"/>
+        <circle id="s5-gs-dot" cx="348" cy="110" r="6" fill="#4ce0b3" stroke="#06080c" stroke-width="2" opacity="0"/>
+
+        <!-- Labels -->
+        <text id="s5-lbl" x="34" y="34" fill="#ffd166" font-size="12" font-weight="600" font-family="Inter,sans-serif">Exponential curve + load line</text>
+        <text id="s5-sub" x="34" y="52" fill="#a9b4c4" font-size="11" font-family="Inter,sans-serif">Click "Step Gauss-Seidel" to iterate to the Q-point.</text>
+      </svg>
+
+      <div class="viz-readout" id="s5-readout">
+        <span class="ro-chip">Iteration: <b id="s5-iter">0</b></span>
+        <span class="ro-chip blue">v_D: <b id="s5-vd">0.700 V</b></span>
+        <span class="ro-chip mint">i_D: <b id="s5-id">—</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Assume → Analyze → Confirm (Ideal &amp; CVD)</h3>
+        <ul class="pt-list">
+          <li><b>Guess ON:</b> replace diode with a short (Ideal) or a <b>0.7 V battery</b> (CVD). Confirm that current flows forward (<b>i_D &gt; 0</b>).</li>
+          <li><b>Guess OFF:</b> replace diode with an open circuit. Confirm that voltage across it is below turn-on (<b>v_D &lt; 0.7 V</b> for CVD).</li>
+          <li><b>Two-diode tip:</b> if a guess contradicts itself, flip the diode that failed and re-solve.</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Gauss-Seidel &amp; Breakdown</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">1) I<sub>D</sub> = (V<sub>th</sub> − k V<sub>D</sub>)/R<sub>th</sub></span><span class="eq-lbl">Thévenize first, get current from load line</span></div>
+          <div class="eq-item"><span class="eq-m">2) V<sub>D,new</sub> = V<sub>D1</sub> + nV<sub>T</sub> ln(I<sub>D</sub>/I<sub>D1</sub>)</span><span class="eq-lbl">Update diode voltage (converges in ~3 tries)</span></div>
+          <div class="eq-item"><span class="eq-m">V<sub>Z</sub> = V<sub>Z0</sub> + I<sub>Z</sub> r<sub>z</sub></span><span class="eq-lbl">Zener regulator model (reverse breakdown)</span></div>
+          <div class="eq-item"><span class="eq-m">Zener &lt; 5 V · Avalanche &gt; 5 V <span class="nos">‡</span></span><span class="eq-lbl">Tunneling (low V) vs. impact ionization</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 6: SMALL-SIGNAL DIODE & REGULATION ==================== -->
+<section class="slide" data-topic="3. Diode Ckts" data-title="Diode Small-Signal Model &amp; Line Regulation">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 3 · DIODE CIRCUIT ANALYSIS (LESSON 06)</p>
+      <h2 class="s-title">Small-Signal Model &amp; Voltage Regulation</h2>
+      <p class="s-sub">Zoom in on the Q-point: a tiny AC ripple sees the diode as a simple resistor <b>r_d</b>. More DC current = smaller <b>r_d</b> = flatter output!</p>
+    </div>
+    <span class="s-badge">Slide 6 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s6-id">DC Current</label>
+          <input id="s6-id" type="range" min="0.5" max="10" step="0.5" value="2">
+          <span class="val" id="s6-id-val">2.0 mA</span>
+        </div>
+      </div>
+
+      <svg id="s6-svg" viewBox="0 0 480 220" aria-label="Small-signal diode voltage regulator ripple reduction">
+        <!-- Left: AC Small-signal divider -->
+        <rect x="8" y="10" width="246" height="200" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="131" y="29" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle">AC SMALL-SIGNAL DIVIDER</text>
+        <!-- AC source -->
+        <circle cx="48" cy="118" r="18" fill="none" stroke="#5cb8ff" stroke-width="2"/>
+        <path d="M 38 118 Q 43 108 48 118 T 58 118" fill="none" stroke="#5cb8ff" stroke-width="2"/>
+        <text x="48" y="152" fill="#5cb8ff" font-size="11" font-family="monospace" text-anchor="middle">v_in (ripple)</text>
+        <!-- Wire to R -->
+        <path d="M 48 100 V 66 H 82" fill="none" stroke="#e4eaf3" stroke-width="2"/>
+        <rect x="82" y="56" width="52" height="20" rx="3" fill="#141a24" stroke="#e4eaf3" stroke-width="1.8"/>
+        <text x="108" y="70" fill="#e4eaf3" font-size="10.5" font-family="monospace" text-anchor="middle">R = 1kΩ</text>
+        <!-- Wire to N*rd and RL -->
+        <path d="M 134 66 H 218" fill="none" stroke="#e4eaf3" stroke-width="2"/>
+        <line x1="168" y1="66" x2="168" y2="92" stroke="#ff8f5a" stroke-width="2"/>
+        <rect x="150" y="92" width="36" height="52" rx="4" fill="#141a24" stroke="#ff8f5a" stroke-width="2"/>
+        <text x="168" y="122" fill="#ff8f5a" font-size="10.5" font-family="monospace" text-anchor="middle">N·r_d</text>
+        <line x1="168" y1="144" x2="168" y2="176" stroke="#ff8f5a" stroke-width="2"/>
+
+        <line x1="218" y1="66" x2="218" y2="92" stroke="#4ce0b3" stroke-width="2"/>
+        <rect x="202" y="92" width="32" height="52" rx="4" fill="#141a24" stroke="#4ce0b3" stroke-width="1.8"/>
+        <text x="218" y="122" fill="#4ce0b3" font-size="10.5" font-family="monospace" text-anchor="middle">R_L</text>
+        <line x1="218" y1="144" x2="218" y2="176" stroke="#4ce0b3" stroke-width="2"/>
+        <!-- Ground bus -->
+        <path d="M 48 136 V 176 H 218" fill="none" stroke="#e4eaf3" stroke-width="2"/>
+        <circle cx="168" cy="66" r="3.5" fill="#ffd166"/>
+        <text x="192" y="55" fill="#ffd166" font-size="11" font-family="monospace">v_out</text>
+
+        <!-- Right: Input vs Output ripple waves -->
+        <rect x="266" y="10" width="206" height="200" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="369" y="29" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle">INPUT vs OUTPUT RIPPLE</text>
+        <!-- Input wave -->
+        <text x="280" y="54" fill="#5cb8ff" font-size="10.5" font-family="monospace">v_in (±100 mV)</text>
+        <line x1="280" y1="84" x2="458" y2="84" stroke="#232c3a" stroke-dasharray="3 3"/>
+        <path d="M 280 84 Q 302 54 324 84 T 368 84 T 412 84 T 456 84" fill="none" stroke="#5cb8ff" stroke-width="2.2"/>
+        <!-- Output wave (dynamic amplitude) -->
+        <text x="280" y="132" fill="#ffd166" font-size="10.5" font-family="monospace">v_out (regulated!)</text>
+        <line x1="280" y1="164" x2="458" y2="164" stroke="#232c3a" stroke-dasharray="3 3"/>
+        <path id="s6-vout-wave" d="M 280 164 Q 302 156 324 164 T 368 164 T 412 164 T 456 164" fill="none" stroke="#ffd166" stroke-width="2.6"/>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip">Dynamic r_d (1 diode): <b id="s6-rd">13.0 Ω</b></span>
+        <span class="ro-chip mint">Line Reg (3 diodes): <b id="s6-lr">3.7%</b></span>
+        <span class="ro-chip blue">Output Ripple: <b id="s6-rip">±3.7 mV</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>How Small-Signal Analysis Works</h3>
+        <ul class="pt-list">
+          <li><b>Step 1 (DC first):</b> Zero out AC sources, find the DC diode current <b>I_D</b>. Remember to subtract any load current flowing through R_L!</li>
+          <li><b>Step 2 (Find r_d):</b> Compute the diode's small-signal resistance at that DC operating point.</li>
+          <li><b>Step 3 (AC circuit):</b> Zero out DC sources (voltage sources → shorts), replace each diode with <b>r_d</b>, and use a simple voltage divider.</li>
+          <li><b>Sanity check:</b> small-signal only stays accurate if the AC swing per diode is tiny (under <b>5 mV · n</b>).</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Must-Know Formulas</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">r<sub>d</sub> = n V<sub>T</sub> / I<sub>D</sub></span><span class="eq-lbl">Dynamic resistance (higher I_D → smaller r_d)</span></div>
+          <div class="eq-item"><span class="eq-m">R<sub>o</sub> = (N r<sub>d</sub>) ∥ R<sub>L</sub> <span class="nos">‡</span></span><span class="eq-lbl">AC output resistance of N series diodes + load</span></div>
+          <div class="eq-item"><span class="eq-m">Line Reg = Δv<sub>out</sub> / Δv<sub>in</sub> = R<sub>o</sub> / (R + R<sub>o</sub>)</span><span class="eq-lbl">Smaller is better (blocks supply noise)</span></div>
+          <div class="eq-item"><span class="eq-m">|v<sub>d</sub>| ≤ 5 mV · n</span><span class="eq-lbl">Small-signal validity limit</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 7: MOSFET PHYSICS & MODES ==================== -->
+<section class="slide" data-topic="4. Transistors" data-title="MOSFET Channel, Pinch-Off &amp; Modes">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 4 · TRANSISTOR FUNDAMENTALS (LESSONS 08–09, 11)</p>
+      <h2 class="s-title">How a MOSFET Works: Cutoff → Triode → Saturation</h2>
+      <p class="s-sub">Drag the Gate and Drain sliders to watch the channel form, taper, and <b>pinch off</b> — while the Q-point moves on the I–V curve.</p>
+    </div>
+    <span class="s-badge">Slide 7 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s7-vgs">Gate V_GS</label>
+          <input id="s7-vgs" type="range" min="0" max="4" step="0.1" value="2.5">
+          <span class="val" id="s7-vgs-val">2.5 V</span>
+        </div>
+        <div class="slider-row">
+          <label for="s7-vds">Drain V_DS</label>
+          <input id="s7-vds" type="range" min="0" max="5" step="0.1" value="2.5">
+          <span class="val" id="s7-vds-val">2.5 V</span>
+        </div>
+      </div>
+
+      <svg id="s7-svg" viewBox="0 0 480 220" aria-label="MOSFET cross section and I-V curve">
+        <!-- Left: Cross-section -->
+        <rect x="6" y="10" width="234" height="200" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="123" y="28" fill="#a9b4c4" font-size="10.5" font-family="monospace" text-anchor="middle">NMOS CROSS-SECTION (V_tn = 1.0 V)</text>
+        <!-- P-substrate -->
+        <rect x="20" y="96" width="206" height="96" rx="4" fill="rgba(255,143,90,0.12)" stroke="#ff8f5a" stroke-width="1.2"/>
+        <text x="123" y="176" fill="#a9b4c4" font-size="10.5" font-family="monospace" text-anchor="middle">p-body (tied to Source)</text>
+        <!-- Source & Drain n+ wells -->
+        <rect x="26" y="96" width="42" height="36" rx="3" fill="rgba(92,184,255,0.28)" stroke="#5cb8ff" stroke-width="1.5"/>
+        <text x="47" y="118" fill="#5cb8ff" font-size="11" font-weight="700" text-anchor="middle">S n+</text>
+        <rect x="178" y="96" width="42" height="36" rx="3" fill="rgba(92,184,255,0.28)" stroke="#5cb8ff" stroke-width="1.5"/>
+        <text x="199" y="118" fill="#5cb8ff" font-size="11" font-weight="700" text-anchor="middle">D n+</text>
+        <!-- Oxide & Gate -->
+        <rect x="64" y="84" width="118" height="12" fill="#232c3a"/>
+        <rect x="70" y="64" width="106" height="20" rx="3" fill="#ffd166"/>
+        <text x="123" y="78" fill="#06080c" font-size="11" font-weight="800" text-anchor="middle">GATE</text>
+        <!-- Dynamic Channel polygon -->
+        <polygon id="s7-channel" points="68,96 178,96 178,108 68,122" fill="#4ce0b3" opacity="0.85"/>
+        <!-- Current flow inside channel -->
+        <line id="s7-flow" x1="176" y1="104" x2="70" y2="104" stroke="#06080c" stroke-width="2" class="anim-flow"/>
+
+        <!-- Right: I_D vs V_DS curve -->
+        <rect x="250" y="10" width="224" height="200" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="362" y="28" fill="#a9b4c4" font-size="10.5" font-family="monospace" text-anchor="middle">DRAIN CURRENT I_D vs V_DS</text>
+        <line x1="280" y1="184" x2="460" y2="184" stroke="#3a475c" stroke-width="1.5"/>
+        <line x1="280" y1="42" x2="280" y2="184" stroke="#3a475c" stroke-width="1.5"/>
+        <!-- Triode/Sat boundary parabola -->
+        <path d="M 280 184 Q 332 162 390 52" fill="none" stroke="#ffd166" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <text x="394" y="54" fill="#ffd166" font-size="9.5" font-family="monospace">V_DS=V_OV</text>
+        <!-- Active curve -->
+        <path id="s7-curve" d="" fill="none" stroke="#5cb8ff" stroke-width="2.5"/>
+        <!-- Q-point dot -->
+        <circle id="s7-dot" cx="370" cy="110" r="6" fill="#ff8f5a" stroke="#06080c" stroke-width="2"/>
+        <text x="455" y="198" fill="#a9b4c4" font-size="10" font-family="monospace" text-anchor="end">V_DS</text>
+        <text x="274" y="52" fill="#a9b4c4" font-size="10" font-family="monospace" text-anchor="end">I_D</text>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip mint">Mode: <b id="s7-mode">Saturation</b></span>
+        <span class="ro-chip">Overdrive V_OV: <b id="s7-vov">1.5 V</b></span>
+        <span class="ro-chip blue">I_D: <b id="s7-id">1.13 mA</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Three Modes (Plain English)</h3>
+        <ul class="pt-list">
+          <li><b>Cutoff (OFF):</b> Gate voltage is below threshold → no channel forms → zero current.</li>
+          <li><b>Triode (Variable Resistor):</b> Channel spans end-to-end → current rises with drain voltage. Great for <b>digital switches</b>.</li>
+          <li><b>Saturation (Current Source):</b> Channel pinches off at the drain (still conducts!). Current flattens out → ideal for <b>amplifiers</b>.</li>
+          <li><b>Pinch-off doesn't stop current!</b> Electrons still get swept across the tiny gap; finite slope comes from <b>channel-length modulation</b> (r_o = V_A / I_D).</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Quick Traps &amp; Non-Sheet Rules</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">Overdrive: V<sub>OV</sub> = V<sub>GS</sub> − V<sub>tn</sub></span><span class="eq-lbl">How far above turn-on (must be &gt; 0)</span></div>
+          <div class="eq-item"><span class="eq-m">PMOS: flip to V<sub>SG</sub>, V<sub>SD</sub>, |V<sub>tp</sub>| <span class="nos">‡</span></span><span class="eq-lbl">Sheet 2 only prints NMOS — mirror it!</span></div>
+          <div class="eq-item"><span class="eq-m">Gate tied to Drain → Always Sat <span class="nos">‡</span></span><span class="eq-lbl">Because V_DS = V_GS &gt; V_GS − V_tn</span></div>
+          <div class="eq-item"><span class="eq-m">Body Diode: Source → Drain <span class="nos">‡</span></span><span class="eq-lbl">Discrete NMOS has an internal pn-junction</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 8: MOSFET DC BIAS & BJTS ==================== -->
+<section class="slide" data-topic="4. Transistors" data-title="MOSFET DC Biasing &amp; BJT Essentials">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 4 · TRANSISTOR FUNDAMENTALS (LESSONS 10 &amp; 25)</p>
+      <h2 class="s-title">MOSFET DC Analysis &amp; One-Slide BJT Survival Guide</h2>
+      <p class="s-sub">MOSFETs are voltage-controlled (zero gate current). BJTs are current-controlled (base current gets multiplied by β).</p>
+    </div>
+    <span class="s-badge">Slide 8 / 15</span>
+  </div>
+
+  <div class="s-grid even">
+    <div class="notes-col">
+      <div class="card-box blue">
+        <h3>MOSFET DC Bias 4-Step Recipe</h3>
+        <ul class="pt-list">
+          <li><b>1. Gate current is ALWAYS zero</b> (I_G = 0) → find gate voltage V_G directly from the voltage divider.</li>
+          <li><b>2. Assume Saturation</b> and write V_GS = V_G − I_D R_S into the square-law equation I_D = ½ K_n (V_GS − V_t)².</li>
+          <li><b>3. Solve the quadratic — REJECT the fake root!</b> Only keep the root where <b>V_GS &gt; V_t</b> (positive overdrive).</li>
+          <li><b>4. Verify Saturation:</b> check that <b>V_DS ≥ V_OV</b> (or V_D ≥ V_G − V_t). If it fails, re-solve using the Triode equation!</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>MOSFET vs. BJT Side-by-Side</h3>
+        <table class="mini-tbl">
+          <thead><tr><th>Feature</th><th>MOSFET (NMOS)</th><th>BJT (NPN)</th></tr></thead>
+          <tbody>
+            <tr><td>Control input</td><td>Gate voltage (I_G = 0)</td><td>Base current (I_C = β I_B)</td></tr>
+            <tr><td>Turn-on voltage</td><td>V_GS &gt; V_tn</td><td>V_BE ≈ 0.7 V</td></tr>
+            <tr><td>Amplifier mode</td><td>Saturation (V_DS ≥ V_OV)</td><td>Active (V_CE &gt; 0.2 V)</td></tr>
+            <tr><td>Transconductance</td><td>g_m = K_n V_OV = 2I_D/V_OV</td><td>g_m = I_C / V_T (much bigger!)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s8-bjt">
+          <button data-m="cut">Cutoff</button>
+          <button class="is-on" data-m="act">Active (Amp)</button>
+          <button data-m="sat">Saturation (Switch)</button>
+        </div>
+      </div>
+
+      <svg id="s8-svg" viewBox="0 0 440 205" aria-label="BJT NPN operating modes">
+        <!-- NPN transistor symbol -->
+        <circle cx="170" cy="102" r="46" fill="#0d1118" stroke="#3a475c" stroke-width="1.5"/>
+        <line x1="152" y1="74" x2="152" y2="130" stroke="#f4f6fa" stroke-width="3"/>
+        <line x1="88" y1="102" x2="152" y2="102" stroke="#5cb8ff" stroke-width="2.5" id="s8-ib-wire"/>
+        <line x1="152" y1="88" x2="195" y2="56" stroke="#ff8f5a" stroke-width="2.5"/>
+        <line x1="195" y1="56" x2="195" y2="20" stroke="#ff8f5a" stroke-width="2.5" id="s8-ic-wire"/>
+        <line x1="152" y1="116" x2="195" y2="148" stroke="#4ce0b3" stroke-width="2.5"/>
+        <line x1="195" y1="148" x2="195" y2="188" stroke="#4ce0b3" stroke-width="2.5" id="s8-ie-wire"/>
+        <!-- NPN emitter arrow -->
+        <polygon points="183,132 195,148 176,143" fill="#4ce0b3"/>
+
+        <text x="64" y="106" fill="#5cb8ff" font-size="12" font-family="monospace" font-weight="700">B</text>
+        <text x="208" y="34" fill="#ff8f5a" font-size="12" font-family="monospace" font-weight="700">C (I_C)</text>
+        <text x="208" y="182" fill="#4ce0b3" font-size="12" font-family="monospace" font-weight="700">E (I_E)</text>
+
+        <!-- Mode info box inside SVG -->
+        <rect x="262" y="22" width="166" height="160" rx="10" fill="#141a24" stroke="#232c3a"/>
+        <text x="345" y="46" fill="#ffd166" font-size="12.5" font-weight="700" text-anchor="middle" id="s8-mtitle">ACTIVE MODE</text>
+        <text x="276" y="72" fill="#e4eaf3" font-size="11.5" id="s8-l1">• BE junction: Forward</text>
+        <text x="276" y="94" fill="#e4eaf3" font-size="11.5" id="s8-l2">• BC junction: Reverse</text>
+        <text x="276" y="118" fill="#4ce0b3" font-size="11.5" font-family="monospace" id="s8-l3">I_C = β · I_B</text>
+        <text x="276" y="140" fill="#5cb8ff" font-size="11.5" font-family="monospace" id="s8-l4">V_BE ≈ 0.7 V</text>
+        <text x="276" y="162" fill="#ff8f5a" font-size="11.5" font-family="monospace" id="s8-l5">Check: V_CE &gt; 0.2 V</text>
+      </svg>
+
+      <div class="eq-grid">
+        <div class="eq-item"><span class="eq-m">I<sub>B</sub> = (V<sub>th</sub> − 0.7) / [R<sub>th</sub> + (β+1)R<sub>E</sub>] <span class="nos">‡</span></span><span class="eq-lbl">BJT base-loop KVL (reflects R_E by β+1!)</span></div>
+        <div class="eq-item"><span class="eq-m">r<sub>π</sub> = β / g<sub>m</sub> ,  r<sub>o</sub> = V<sub>A</sub> / I<sub>C</sub></span><span class="eq-lbl">Small-signal input &amp; Early output resistance</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 9: AMPLIFIER TOPOLOGIES ==================== -->
+<section class="slide" data-topic="5. Amplifiers" data-title="Amplifier Topologies: CS, CD, CG &amp; T-Model">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 5 · TRANSISTOR AMPLIFIERS (LESSONS 15–17)</p>
+      <h2 class="s-title">The 3 Amplifier Topologies &amp; When to Use Each</h2>
+      <p class="s-sub">Click a topology to inspect its small-signal signal path, gain, input resistance, and output resistance.</p>
+    </div>
+    <span class="s-badge">Slide 9 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s9-topo">
+          <button class="is-on" data-t="cs">Common-Source (CS)</button>
+          <button data-t="csdeg">CS + R_S1</button>
+          <button data-t="cd">Common-Drain (CD)</button>
+          <button data-t="cg">Common-Gate (CG)</button>
+        </div>
+      </div>
+
+      <svg id="s9-svg" viewBox="0 0 480 218" aria-label="Amplifier topology small-signal path">
+        <!-- Dynamic topology diagram rendered by JS -->
+        <g id="s9-stage"></g>
+      </svg>
+
+      <div class="viz-readout" id="s9-readout">
+        <span class="ro-chip mint">Gain A_vo: <b id="s9-av">−g_m R_D</b></span>
+        <span class="ro-chip blue">R_in: <b id="s9-rin">R_G (Huge)</b></span>
+        <span class="ro-chip">R_out: <b id="s9-rout">R_D ∥ r_o</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Pick the Right Topology Instantly</h3>
+        <table class="mini-tbl" id="s9-tbl">
+          <thead><tr><th>Stage</th><th>Job</th><th>Gain</th><th>R_in / R_out</th></tr></thead>
+          <tbody>
+            <tr data-t="cs" class="is-hl"><td><b>CS</b></td><td>Big voltage gain</td><td>Large, inverting</td><td>High / Med</td></tr>
+            <tr data-t="csdeg"><td><b>CS+R_S1</b></td><td>Linear, stable gain</td><td>−R_D / (1/g_m + R_S1)</td><td>High / Med</td></tr>
+            <tr data-t="cd"><td><b>CD</b></td><td>Voltage buffer (drive low R_L)</td><td>≈ +1 (non-inv)</td><td>High / <b>Very Low</b></td></tr>
+            <tr data-t="cg"><td><b>CG</b></td><td>Current buffer / high freq</td><td>+g_m R_D</td><td><b>Very Low</b> / Med</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-box mint">
+        <h3>Small-Signal Golden Rules</h3>
+        <ul class="pt-list">
+          <li><b>Anything touching the Source? Use the T-model!</b> It puts <b>1/g_m</b> right in series with the source resistor so gain is an instant ratio.</li>
+          <li><b>DC sources → AC ground;</b> big coupling &amp; bypass capacitors → <b>AC shorts</b>.</li>
+          <li><b>Cascaded stages:</b> Stage 1's output sees Stage 2's input resistance as its load! Multiply the loaded gains together.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 10: AMPLIFIER VTC, SWING & DESIGN ==================== -->
+<section class="slide" data-topic="5. Amplifiers" data-title="CS VTC, Signal Swing &amp; Design Recipe">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 5 · TRANSISTOR AMPLIFIERS (LESSONS 18–20, 26)</p>
+      <h2 class="s-title">Signal Swing, Clipping &amp; CS Design Rules</h2>
+      <p class="s-sub">Move the Q-point or crank up the input wave to see <b>cutoff clipping (top)</b> and <b>triode clipping (bottom)</b> happen live.</p>
+    </div>
+    <span class="s-badge">Slide 10 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s10-q">Bias V_DSQ</label>
+          <input id="s10-q" type="range" min="1.5" max="8.5" step="0.25" value="5.5">
+          <span class="val" id="s10-q-val">5.5 V</span>
+        </div>
+        <div class="slider-row">
+          <label for="s10-amp">Input Swing</label>
+          <input id="s10-amp" type="range" min="0.5" max="4.5" step="0.25" value="2.0">
+          <span class="val" id="s10-amp-val">±2.0 V</span>
+        </div>
+      </div>
+
+      <svg id="s10-svg" viewBox="0 0 480 220" aria-label="CS amplifier output swing and clipping visualizer">
+        <!-- Rail lines -->
+        <rect x="16" y="16" width="448" height="188" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <!-- V_DD ceiling (Cutoff) -->
+        <line x1="36" y1="36" x2="444" y2="36" stroke="#ff6b7a" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <text x="440" y="31" fill="#ff6b7a" font-size="10.5" font-family="monospace" text-anchor="end">V_DD = 10 V (Cutoff ceiling — headroom)</text>
+        <!-- Triode floor -->
+        <line x1="36" y1="168" x2="444" y2="168" stroke="#ffd166" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <text x="440" y="183" fill="#ffd166" font-size="10.5" font-family="monospace" text-anchor="end">Triode floor v_D = v_G − V_t (legroom)</text>
+        <!-- Q-point DC line -->
+        <line id="s10-qline" x1="36" y1="102" x2="444" y2="102" stroke="#5cb8ff" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <text id="s10-qlbl" x="42" y="96" fill="#5cb8ff" font-size="10.5" font-family="monospace">Q-point</text>
+        <!-- Ideal unclipped ghost wave -->
+        <path id="s10-ghost" d="" fill="none" stroke="#34425a" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <!-- Actual output waveform (clipped if hitting rails!) -->
+        <path id="s10-wave" d="" fill="none" stroke="#4ce0b3" stroke-width="2.8"/>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip blue">Headroom (up): <b id="s10-head">4.5 V</b></span>
+        <span class="ro-chip">Legroom (down): <b id="s10-leg">4.0 V</b></span>
+        <span class="ro-chip mint" id="s10-status-chip">Status: <b id="s10-status">Clean Sine!</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Center the Q-Point for Max Swing</h3>
+        <ul class="pt-list">
+          <li><b>Max symmetric swing = smaller of headroom (up) and legroom (down).</b></li>
+          <li><b>Top clips at cutoff</b> when drain current hits zero (output hits V_DD or the AC cutoff limit).</li>
+          <li><b>Bottom clips at triode</b> when the drain drops below gate minus threshold.</li>
+          <li><b>Linearity rule:</b> keep peak gate-source AC swing under <b>0.2 × V_OV</b> so the output doesn't distort (low THD).</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Critical Design Checks</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">I<sub>D</sub> = 2 K<sub>n</sub> [V<sub>DD</sub> / (3|A<sub>vo</sub>|)]²</span><span class="eq-lbl">CS bias current for target gain (⅓ V_DD budget)</span></div>
+          <div class="eq-item"><span class="eq-m">V<sub>DD</sub> / 3 split (R_D, V_DS, R_S)</span><span class="eq-lbl">Standard CS bias budget (⅓ each)</span></div>
+          <div class="eq-item"><span class="eq-m">Cap (+) → higher DC voltage <span class="nos">‡</span></span><span class="eq-lbl">Electrolytic capacitor polarity rule</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 11: CMOS PUN & PDN ==================== -->
+<section class="slide" data-topic="6. CMOS Logic" data-title="CMOS Pull-Up &amp; Pull-Down Networks">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 6 · COMBINATIONAL LOGIC (LESSONS 28–29)</p>
+      <h2 class="s-title">CMOS Gates: Click the Inputs to Watch Current Flow</h2>
+      <p class="s-sub">PMOS pulls the output <b>UP</b> to V_DD (turns on with a 0). NMOS pulls the output <b>DOWN</b> to ground (turns on with a 1). Never both at once!</p>
+    </div>
+    <span class="s-badge">Slide 11 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s11-gate">
+          <button class="is-on" data-g="nand">NAND2</button>
+          <button data-g="nor">NOR2</button>
+          <button data-g="complex">Y = (A·(B+C))&#x0305;</button>
+        </div>
+        <button class="act-btn" id="s11-a">A = 0</button>
+        <button class="act-btn" id="s11-b">B = 0</button>
+        <button class="act-btn" id="s11-c" style="display:none">C = 0</button>
+      </div>
+
+      <svg id="s11-svg" viewBox="0 0 480 225" aria-label="Interactive CMOS PUN and PDN gate">
+        <g id="s11-stage"></g>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip mint">Output Y: <b id="s11-out">1 (HIGH — V_DD)</b></span>
+        <span class="ro-chip blue">Active Network: <b id="s11-net">PUN (PMOS)</b></span>
+        <span class="ro-chip">Static Current: <b>0 A</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>3-Step CMOS Synthesis Recipe</h3>
+        <ul class="pt-list">
+          <li><b>Step 1 — Build the Pull-Down (NMOS) first:</b> write the formula for <b>when Y = 0</b> (that's Y̅, with no outer bar).</li>
+          <li><b>Step 2 — Map logic to wiring:</b> <b>AND = series</b> stack of NMOS; <b>OR = parallel</b> branches of NMOS.</li>
+          <li><b>Step 3 — Build the Pull-Up (PMOS) as the exact dual:</b> swap every series connection to parallel, and every parallel connection to series!</li>
+        </ul>
+      </div>
+
+      <div class="card-box mint">
+        <h3>Why CMOS Dominates Modern Chips</h3>
+        <ul class="pt-list">
+          <li><b>Zero static power:</b> in steady state, either PUN or PDN is completely OFF — no direct path from V_DD to ground.</li>
+          <li><b>Full rail-to-rail swing:</b> PMOS passes a strong <b>1</b> (full V_DD); NMOS passes a strong <b>0</b> (true 0 V).</li>
+          <li><b>Need a non-inverting gate (like AND)?</b> Build NAND, then add a CMOS inverter!</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 12: CMOS VTC, NOISE MARGINS & SIZING ==================== -->
+<section class="slide" data-topic="6. CMOS Logic" data-title="Inverter VTC, Noise Margins &amp; Gate Sizing">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 6 · COMBINATIONAL LOGIC (LESSONS 30 &amp; 32)</p>
+      <h2 class="s-title">Inverter VTC, Noise Margins &amp; Transistor Sizing</h2>
+      <p class="s-sub">Slide the NMOS-to-PMOS strength ratio to see how a stronger NMOS pulls the switching point left and shrinks low noise margin.</p>
+    </div>
+    <span class="s-badge">Slide 12 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="slider-row">
+          <label for="s12-ratio">Strength Ratio (r = β_n / β_p)</label>
+          <input id="s12-ratio" type="range" min="0.25" max="4" step="0.05" value="1">
+          <span class="val" id="s12-ratio-val">1.00 (Matched)</span>
+        </div>
+        <button class="act-btn ghost" id="s12-match">Match (1:1)</button>
+      </div>
+
+      <svg id="s12-svg" viewBox="0 0 480 225" aria-label="CMOS inverter VTC and noise margins">
+        <!-- Axes -->
+        <rect x="44" y="18" width="210" height="172" fill="#0d1118" stroke="#232c3a"/>
+        <line x1="44" y1="190" x2="254" y2="18" stroke="#232c3a" stroke-dasharray="4 3"/>
+        <text x="250" y="206" fill="#a9b4c4" font-size="10.5" font-family="monospace" text-anchor="end">V_in (0 → V_DD)</text>
+        <text x="38" y="28" fill="#a9b4c4" font-size="10.5" font-family="monospace" text-anchor="end">V_DD</text>
+        <text x="38" y="192" fill="#a9b4c4" font-size="10.5" font-family="monospace" text-anchor="end">0</text>
+
+        <!-- Dynamic VTC curve -->
+        <path id="s12-vtc" d="" fill="none" stroke="#ff8f5a" stroke-width="3"/>
+        <!-- V_M marker -->
+        <line id="s12-vm-line" x1="149" y1="18" x2="149" y2="190" stroke="#ffd166" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <circle id="s12-vm-dot" cx="149" cy="104" r="5.5" fill="#ffd166" stroke="#06080c" stroke-width="2"/>
+        <text id="s12-vm-lbl" x="155" y="96" fill="#ffd166" font-size="11" font-family="monospace" font-weight="700">V_M</text>
+
+        <!-- Right: Noise Margin Bars -->
+        <rect x="272" y="18" width="196" height="172" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <text x="370" y="38" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle">NOISE MARGINS (V_DD = 1.8 V)</text>
+        <!-- NM_H bar -->
+        <text x="288" y="68" fill="#5cb8ff" font-size="11" font-weight="600">High Margin (NM_H)</text>
+        <rect x="288" y="76" width="164" height="18" rx="4" fill="#141a24" stroke="#232c3a"/>
+        <rect id="s12-nmh-bar" x="288" y="76" width="80" height="18" rx="4" fill="#5cb8ff"/>
+        <text id="s12-nmh-val" x="452" y="68" fill="#5cb8ff" font-size="11" font-family="monospace" text-anchor="end">0.75 V</text>
+        <!-- NM_L bar -->
+        <text x="288" y="124" fill="#4ce0b3" font-size="11" font-weight="600">Low Margin (NM_L)</text>
+        <rect x="288" y="132" width="164" height="18" rx="4" fill="#141a24" stroke="#232c3a"/>
+        <rect id="s12-nml-bar" x="288" y="132" width="80" height="18" rx="4" fill="#4ce0b3"/>
+        <text id="s12-nml-val" x="452" y="124" fill="#4ce0b3" font-size="11" font-family="monospace" text-anchor="end">0.75 V</text>
+        <text x="370" y="176" fill="#ffd166" font-size="10.5" text-anchor="middle" id="s12-tip">Symmetric! Max noise immunity.</text>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip">Threshold V_M: <b id="s12-vm">0.90 V</b></span>
+        <span class="ro-chip mint">Order check: <b>0 &lt; V_IL &lt; V_M &lt; V_IH &lt; V_DD</b></span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Sizing Any CMOS Gate (Match the Inverter!)</h3>
+        <ul class="pt-list">
+          <li><b>Base inverter:</b> holes are slower than electrons, so make the PMOS wider: <b>W_p = (μ_n / μ_p) · W_n</b> (typically 2× to 3× wider).</li>
+          <li><b>Series transistors add resistance:</b> a stack of <b>k</b> transistors in series must each be <b>k× wider</b> to keep the same worst-case resistance!</li>
+          <li><b>Parallel transistors:</b> worst case is when only <b>one</b> branch turns on — size each branch independently to match the reference inverter.</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Noise Margin Formulas</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">NM<sub>H</sub> = V<sub>DD</sub> − V<sub>IH</sub></span><span class="eq-lbl">Noise tolerance on a logic HIGH</span></div>
+          <div class="eq-item"><span class="eq-m">NM<sub>L</sub> = V<sub>IL</sub> − 0</span><span class="eq-lbl">Noise tolerance on a logic LOW</span></div>
+          <div class="eq-item"><span class="eq-m">V<sub>M</sub> = V<sub>DD</sub> / 2 (when matched)</span><span class="eq-lbl">Stronger NMOS shifts V_M left; stronger PMOS shifts right</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 13: PROPAGATION DELAY & POWER ==================== -->
+<section class="slide" data-topic="6. CMOS Logic" data-title="Propagation Delay &amp; Dynamic Power">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 6 · COMBINATIONAL LOGIC (LESSONS 31–32)</p>
+      <h2 class="s-title">How Fast Does It Switch? Delay &amp; Power</h2>
+      <p class="s-sub">Switching a gate means charging or discharging its output capacitor through the ON transistor. Compare the two delay methods below.</p>
+    </div>
+    <span class="s-badge">Slide 13 / 15</span>
+  </div>
+
+  <div class="s-grid">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s13-method">
+          <button class="is-on" data-m="rc">Method 2: Equivalent R</button>
+          <button data-m="iavg">Method 1: Avg Current</button>
+        </div>
+        <div class="slider-row">
+          <label for="s13-vdd">Supply V_DD</label>
+          <input id="s13-vdd" type="range" min="1.2" max="3.3" step="0.1" value="1.8">
+          <span class="val" id="s13-vdd-val">1.8 V</span>
+        </div>
+      </div>
+
+      <svg id="s13-svg" viewBox="0 0 480 215" aria-label="CMOS RC propagation delay waveform">
+        <rect x="10" y="10" width="460" height="195" rx="10" fill="#0d1118" stroke="#232c3a"/>
+        <!-- Input step (rising) -->
+        <text x="26" y="34" fill="#5cb8ff" font-size="11" font-family="monospace">V_in (0 → V_DD)</text>
+        <polyline points="26,86 120,86 120,44 452,44" fill="none" stroke="#5cb8ff" stroke-width="2.2"/>
+        <!-- Output decay (falling) -->
+        <text x="26" y="120" fill="#ff8f5a" font-size="11" font-family="monospace">V_out (discharging C_tot)</text>
+        <line x1="26" y1="158" x2="452" y2="158" stroke="#34425a" stroke-dasharray="4 3"/>
+        <text x="450" y="153" fill="#a9b4c4" font-size="10" font-family="monospace" text-anchor="end">50% V_DD</text>
+        <path id="s13-vout" d="M 26 128 L 120 128 Q 160 128 210 158 T 452 190" fill="none" stroke="#ff8f5a" stroke-width="2.8"/>
+        <!-- t_PHL measurement bracket -->
+        <line x1="120" y1="44" x2="120" y2="195" stroke="#ffd166" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <line id="s13-tline" x1="210" y1="158" x2="210" y2="195" stroke="#ffd166" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <line id="s13-span" x1="120" y1="184" x2="210" y2="184" stroke="#ffd166" stroke-width="2.2"/>
+        <text id="s13-tlbl" x="165" y="177" fill="#ffd166" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle">t_PHL</text>
+      </svg>
+
+      <div class="viz-readout">
+        <span class="ro-chip">Delay t_PHL: <b id="s13-delay">34.7 ps</b></span>
+        <span class="ro-chip red">Dynamic Power: <b id="s13-pwr">1.00×</b></span>
+        <span class="ro-chip mint" id="s13-note">Higher V_DD = faster, but power scales as V_DD²!</span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box accent">
+        <h3>Choosing the Right Delay Method</h3>
+        <ul class="pt-list">
+          <li><b>Method 1 (Average Current):</b> finds current at the start and midpoint of the drop. <b>Always use this if V_DD changes!</b></li>
+          <li><b>Method 2 (Equivalent Resistance):</b> models the ON transistor as a fixed resistor R_eq, giving <b>0.693 · R_eq · C_tot</b>. Super fast when V_DD is fixed.</li>
+          <li><b>Miller Effect trap:</b> gate-to-drain capacitance <b>C_gd counts 2×</b> in C_int because its two ends swing in opposite directions!</li>
+        </ul>
+      </div>
+
+      <div class="card-box amber">
+        <h3>Delay &amp; Power Formulas</h3>
+        <div class="eq-grid">
+          <div class="eq-item"><span class="eq-m">t<sub>PHL</sub> = C V<sub>DD</sub> / (2 I<sub>avg</sub>)</span><span class="eq-lbl">Method 1 (Average current)</span></div>
+          <div class="eq-item"><span class="eq-m">t<sub>PHL</sub> = 0.693 R<sub>eq,n</sub> C<sub>tot</sub></span><span class="eq-lbl">Method 2 (RC step: ln 2 ≈ 0.693)</span></div>
+          <div class="eq-item"><span class="eq-m">t<sub>P</sub> = (t<sub>PHL</sub> + t<sub>PLH</sub>) / 2</span><span class="eq-lbl">Average propagation delay</span></div>
+          <div class="eq-item"><span class="eq-m">P<sub>dyn</sub> = f C V<sub>DD</sub>² ,  E = C V<sub>DD</sub>² <span class="nos">‡</span></span><span class="eq-lbl">Dynamic switching power (half lost as heat)</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 14: MEMORY & 6T SRAM ==================== -->
+<section class="slide" data-topic="7. Memory" data-title="SR Latches &amp; 6T SRAM READ / WRITE">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">TOPIC 7 · MEMORY (LESSONS 33–36) · NOT ON EQUATION SHEETS ‡</p>
+      <h2 class="s-title">6T SRAM Cell: The READ &amp; WRITE Tug-of-War</h2>
+      <p class="s-sub">Two cross-coupled inverters hold a bit forever. Switch modes below to see which transistors fight each other during READ vs. WRITE!</p>
+    </div>
+    <span class="s-badge">Slide 14 / 15</span>
+  </div>
+
+  <div class="s-grid wide-left">
+    <div class="viz-card">
+      <div class="viz-bar">
+        <div class="seg" id="s14-mode">
+          <button class="is-on" data-m="hold">HOLD (Store 0)</button>
+          <button data-m="read">READ 0 (Protect 0!)</button>
+          <button data-m="write">WRITE 1 (Overpower 1!)</button>
+        </div>
+      </div>
+
+      <svg id="s14-svg" viewBox="0 0 520 235" aria-label="6T SRAM cell interactive schematic">
+        <!-- Bitlines B and Bbar -->
+        <line x1="48" y1="22" x2="48" y2="218" stroke="#5cb8ff" stroke-width="3" id="s14-b-line"/>
+        <text x="48" y="15" fill="#5cb8ff" font-size="12" font-family="monospace" font-weight="700" text-anchor="middle">B</text>
+        <text id="s14-b-v" x="48" y="232" fill="#5cb8ff" font-size="11" font-family="monospace" text-anchor="middle">V_DD/2</text>
+
+        <line x1="472" y1="22" x2="472" y2="218" stroke="#5cb8ff" stroke-width="3" id="s14-bb-line"/>
+        <text x="472" y="15" fill="#5cb8ff" font-size="12" font-family="monospace" font-weight="700" text-anchor="middle">B&#x0305;</text>
+        <text id="s14-bb-v" x="472" y="232" fill="#5cb8ff" font-size="11" font-family="monospace" text-anchor="middle">V_DD/2</text>
+
+        <!-- Wordline W -->
+        <line x1="90" y1="36" x2="430" y2="36" stroke="#a9b4c4" stroke-width="2.2" id="s14-w-line"/>
+        <text id="s14-w-lbl" x="260" y="28" fill="#a9b4c4" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle">Wordline W = 0 (Access OFF)</text>
+
+        <!-- Access transistors A1 (left) and A2 (right) -->
+        <rect id="s14-a1" x="88" y="102" width="54" height="32" rx="6" fill="#141a24" stroke="#3a475c" stroke-width="2"/>
+        <text x="115" y="122" fill="#f4f6fa" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle">A1</text>
+        <line x1="115" y1="36" x2="115" y2="102" stroke="#3a475c" stroke-width="1.6" id="s14-wg1"/>
+        <line x1="48" y1="118" x2="88" y2="118" stroke="#e4eaf3" stroke-width="2"/>
+        <line x1="142" y1="118" x2="184" y2="118" stroke="#e4eaf3" stroke-width="2"/>
+
+        <rect id="s14-a2" x="378" y="102" width="54" height="32" rx="6" fill="#141a24" stroke="#3a475c" stroke-width="2"/>
+        <text x="405" y="122" fill="#f4f6fa" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle">A2</text>
+        <line x1="405" y1="36" x2="405" y2="102" stroke="#3a475c" stroke-width="1.6" id="s14-wg2"/>
+        <line x1="336" y1="118" x2="378" y2="118" stroke="#e4eaf3" stroke-width="2"/>
+        <line x1="432" y1="118" x2="472" y2="118" stroke="#e4eaf3" stroke-width="2"/>
+
+        <!-- Left Inverter (P1 top, N1 bottom) -->
+        <rect id="s14-p1" x="184" y="64" width="44" height="30" rx="5" fill="#141a24" stroke="#3a475c" stroke-width="1.8"/>
+        <text x="206" y="83" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle">P1</text>
+        <rect id="s14-n1" x="184" y="142" width="44" height="30" rx="5" fill="#141a24" stroke="#4ce0b3" stroke-width="2"/>
+        <text x="206" y="161" fill="#4ce0b3" font-size="11" font-family="monospace" font-weight="700" text-anchor="middle">N1</text>
+        <line x1="206" y1="94" x2="206" y2="142" stroke="#e4eaf3" stroke-width="2"/>
+        <!-- Node Q -->
+        <circle cx="206" cy="118" r="14" fill="#0d1118" stroke="#ffd166" stroke-width="2" id="s14-q-node"/>
+        <text x="206" y="122" fill="#ffd166" font-size="11.5" font-family="monospace" font-weight="700" text-anchor="middle" id="s14-q-txt">Q=0</text>
+
+        <!-- Right Inverter (P2 top, N2 bottom) -->
+        <rect id="s14-p2" x="292" y="64" width="44" height="30" rx="5" fill="#141a24" stroke="#ff8f5a" stroke-width="2"/>
+        <text x="314" y="83" fill="#ff8f5a" font-size="11" font-family="monospace" font-weight="700" text-anchor="middle">P2</text>
+        <rect id="s14-n2" x="292" y="142" width="44" height="30" rx="5" fill="#141a24" stroke="#3a475c" stroke-width="1.8"/>
+        <text x="314" y="161" fill="#a9b4c4" font-size="11" font-family="monospace" text-anchor="middle">N2</text>
+        <line x1="314" y1="94" x2="314" y2="142" stroke="#e4eaf3" stroke-width="2"/>
+        <!-- Node Qbar -->
+        <circle cx="314" cy="118" r="14" fill="#0d1118" stroke="#ff8f5a" stroke-width="2" id="s14-qb-node"/>
+        <text x="314" y="122" fill="#ff8f5a" font-size="11" font-family="monospace" font-weight="700" text-anchor="middle" id="s14-qb-txt">Q&#x0305;=1</text>
+
+        <!-- Cross-coupling wires -->
+        <line x1="220" y1="118" x2="292" y2="118" stroke="#34425a" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+        <!-- Animated tug-of-war current path -->
+        <path id="s14-tug" d="" fill="none" stroke="#ffd166" stroke-width="3.2" class="anim-flow" opacity="0"/>
+
+        <!-- Bottom banner -->
+        <rect x="86" y="186" width="348" height="32" rx="7" fill="#141a24" stroke="#232c3a"/>
+        <text id="s14-banner" x="260" y="206" fill="#e4eaf3" font-size="11.5" font-family="Inter,sans-serif" text-anchor="middle">Hold: W = 0 isolates the cell; inverters lock Q = 0 and Q&#x0305; = 1.</text>
+      </svg>
+
+      <div class="viz-readout" id="s14-readout">
+        <span class="ro-chip">Φ_P (Pre-charge): <b id="s14-phip">OFF</b></span>
+        <span class="ro-chip blue">Φ_S (Sense Amp): <b id="s14-phis">OFF</b></span>
+        <span class="ro-chip mint" id="s14-rule">Sizing Rule: —</span>
+      </div>
+    </div>
+
+    <div class="notes-col">
+      <div class="card-box amber">
+        <h3>READ vs. WRITE Tug-of-War <span class="nos">‡</span></h3>
+        <ul class="pt-list">
+          <li><b>READ sequence:</b> Pre-charge (Φ_P) to V_DD/2 → Wordline (W) ON → Sense amp (Φ_S) amplifies tiny ΔV.</li>
+          <li><b>READ sizing (Protect the 0!):</b> Access A1 (Sat) tries to bump Q up; Pull-down N1 (Triode) holds Q down. Keep <b>V_Q &lt; V_tn</b> → <b>N1 must beat A1</b> (caps W_a).</li>
+          <li><b>WRITE sequence:</b> Φ_P = Φ_S = 0! Drivers force B=1, B̅=0 → Wordline ON.</li>
+          <li><b>WRITE sizing (Overpower the 1!):</b> Access A2 (Triode) pulls Q̅ down; Pull-up P2 (Sat edge) holds Q̅ up. Pull <b>V_Q̅ &lt; V_t</b> → <b>A2 must beat P2</b> (caps W_p).</li>
+        </ul>
+      </div>
+
+      <div class="card-box blue">
+        <h3>Key Memory Facts <span class="nos">‡</span></h3>
+        <ul class="pt-list">
+          <li><b>Why is WRITE faster than READ?</b> Big drivers flip a tiny cell node (a few fF), whereas READ asks tiny cell transistors to nudge a huge bitline (&gt;100 fF).</li>
+          <li><b>SR Latch min pulse width:</b> input must stay active for at least <b>t_PHL + t_PLH</b> (one full round trip around the loop).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SLIDE 15: EXAM-DAY CHECKLIST ==================== -->
+<section class="slide" data-topic="Checklist" data-title="Exam-Day Rapid Checklist &amp; Must-Knows">
+  <div class="s-head">
+    <div>
+      <p class="s-kicker">FINAL CHECK · HIGH-YIELD TRAPS &amp; NON-SHEET RULES</p>
+      <h2 class="s-title">Exam-Day Rapid Checklist (Tap to Check Off)</h2>
+      <p class="s-sub">Everything not on the equation sheets + the classic mistakes that cost points. Tap each card once you're confident on it.</p>
+    </div>
+    <span class="s-badge" id="s15-score">0 / 8 Ready</span>
+  </div>
+
+  <div class="chk-grid" id="s15-grid">
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>1. Units &amp; Temperature First</b><span>Always convert °C → K, keep silicon lengths in <b>cm</b>, match mA with kΩ, and use <b>kΩ × fF = ps</b>.</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>2. Always Confirm Diode Guesses</b><span>ON means forward current (&gt;0); OFF means voltage below turn-on. In Gauss-Seidel, <b>Thévenize first</b>!</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>3. Small-Signal Diode &amp; Zener <span class="nos">‡</span></b><span>Find DC current first (subtract load current!). For N series diodes, AC resistance is <b>N·r_d ∥ R_L</b>. Check |v_d| ≤ 5 mV·n.</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>4. MOSFET Quadratic &amp; PMOS <span class="nos">‡</span></b><span>Reject the root with V_GS &lt; V_t! Verify Saturation (V_DS ≥ V_OV). PMOS mirrors NMOS; diode-connected FET is always Sat.</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>5. Amplifier Swing &amp; T-Model <span class="nos">‡</span></b><span>Use the <b>T-model</b> when anything touches the source. Electrolytic cap (+) goes on the higher DC node. Check triode, cutoff, and v_gs,pk ≤ 0.2 V_OV.</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>6. CMOS Synthesis &amp; Sizing</b><span>Build PDN from Y̅ (AND=series, OR=parallel), PUN is the dual. Series stack of k transistors scales width by <b>k×</b>.</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>7. Delay Methods &amp; Miller Effect</b><span>Use <b>Method 1 (Avg Current)</b> if V_DD changes. Count gate-drain capacitance <b>2×</b> in C_int. Dynamic power scales as V_DD².</span></div>
+    </div>
+    <div class="chk-card" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="chk-box"></div>
+      <div class="chk-body"><b>8. 6T SRAM Sizing from Scratch <span class="nos">‡</span></b><span>No equation sheet for Memory! READ: N(tri) ≥ A(sat) at V_tn. WRITE: A(tri) ≥ P(sat) at V_t. Both Φ_P &amp; Φ_S OFF during WRITE.</span></div>
+    </div>
+  </div>
+
+  <div class="ref-links">
+    <a class="ref-link" href="final-review.html">Full Written Final Review &amp; Worked L41 Problems ↗</a>
+    <a class="ref-link" href="lesson-guides/lesson-41.html">Lesson 41 Filled Notetaker ↗</a>
+    <a class="ref-link" href="equation-sheets/index.html">Official Equation Sheets 1–4 ↗</a>
+    <button class="act-btn ghost" id="s15-restart" style="margin-left:auto">Restart Slideshow</button>
+  </div>
+</section>
+
+</main>
+
+<!-- Floating bottom navigation dock -->
+<div class="deck-dock" role="toolbar" aria-label="Slide controls">
+  <button class="dock-btn" id="btn-prev" type="button" aria-label="Previous slide">← <span class="lbl-hide">Prev</span></button>
+  <span class="dock-count" id="dock-count">01 / 15</span>
+  <button class="dock-btn primary" id="btn-next" type="button" aria-label="Next slide"><span class="lbl-hide">Next</span> →</button>
+  <span class="dock-sep" aria-hidden="true"></span>
+  <button class="dock-btn" id="btn-grid" type="button" title="Slide overview (O)">Grid</button>
+  <button class="dock-btn" id="btn-fs" type="button" title="Toggle fullscreen (F)">Full</button>
+</div>
+
+<!-- Overview Modal -->
+<dialog class="ov-dialog" id="ov-dialog">
+  <div class="ov-head">
+    <h2>All 15 Review Slides</h2>
+    <button class="dock-btn" id="ov-close" type="button">Close (Esc)</button>
+  </div>
+  <div class="ov-grid" id="ov-grid"></div>
+</dialog>
+</body>
+</html>
