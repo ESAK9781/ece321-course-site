@@ -14,6 +14,7 @@ A static site with no build step and no external dependencies. Open `index.html`
 | `lesson-guides/lesson-NN.html` | One filled notetaker per lesson (single self-contained page, inline SVG and MathML) |
 | `reading-guides/hwN.html` | Homework problem reading guides |
 | `quiz-reviews/`, `cram/`, `gr1.html`, `gr2.html` | Quiz reviews and the general-review (GR) hubs, cram decks, study banks |
+| `practice-finals/` | Practice final exams A–C and their worked-solution keys (PDF downloads), the merged full equation sheet PDF, and the `index.html` hub that links them |
 | `equation-sheets/`, `course-docs/` | Equation sheets and course documents (syllabus, labs, policies) |
 | `assets/` | Shared CSS and JS (`lesson-base.css`, `guide-screen.css`, `navbar.css`, `nav.js`, `app.js`, `ai.js`), `course-data.json`, `search-index.js`, `study/`, `cram/` |
 
